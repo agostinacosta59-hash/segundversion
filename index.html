@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubriendo Microsoft Word</title>
+    <style>
+        :root {
+            --blue-word: #2b579a; /* El azul clásico de Word */
+            --dark-blue: #1e3a6d;
+            --light-bg: #f4f6f9;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--blue-word);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            color: var(--dark-blue);
+            border-bottom: 2px solid var(--blue-word);
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        /* Rejilla de Tarjetas para las Funciones */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--blue-word);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--dark-blue);
+        }
+
+        /* Tabla comparativa estilizada */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--blue-word);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            background-color: #e9ecef;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Todo sobre Microsoft Word</h1>
+        <p>La herramienta esencial para la creación y gestión de documentos académicos y profesionales.</p>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2 class="section-title">¿Qué es Microsoft Word?</h2>
+            <p>Microsoft Word es un software de **procesamiento de textos** creado por la empresa Microsoft. Su función principal es permitir la redacción, edición y diseño de documentos de texto digitales. A diferencia de un bloc de notas simple, Word ofrece herramientas avanzadas para cambiar la tipografía, añadir imágenes, tablas, gráficos y automatizar elementos como índices y bibliografías.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Funciones Principales</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Formato Avanzado</h3>
+                    <p>Permite personalizar fuentes, interlineados, márgenes y estilos temáticos con un solo clic.</p>
+                </div>
+                <div class="card">
+                    <h3>Automatización</h3>
+                    <p>Genera tablas de contenido (índices), listas de ilustraciones y citas bibliográficas automáticamente.</p>
+                </div>
+                <div class="card">
+                    <h3>Revisión Inteligente</h3>
+                    <p>Incluye un potente corrector ortográfico y gramatical, además de herramientas de traducción.</p>
+                </div>
+                <div class="card">
+                    <h3>Colaboración</h3>
+                    <p>Permite guardar archivos en OneDrive para que múltiples usuarios editen el documento en tiempo real.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Word de Escritorio vs. Word Web</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Word de Escritorio (Instalado)</th>
+                        <th>Word Web (Navegador)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Conexión a Internet</strong></td>
+                        <td>No requerida para editar.</td>
+                        <td>Obligatoria.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Costo</strong></td>
+                        <td>Requiere licencia o suscripción.</td>
+                        <td>Gratuito con cuenta Microsoft.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Herramientas Avanzadas</strong></td>
+                        <td>Completas (Macros, combinación de correspondencia).</td>
+                        <td>Limitadas (Funciones esenciales de edición).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Guía Educativa de Tecnología. Creado con fines pedagógicos.</p>
+    </footer>
+
+</body>
+</html>
